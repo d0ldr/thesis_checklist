@@ -1,0 +1,133 @@
+% Thesis checklist converted from Word to LaTeX.
+% Suggested maintenance approach:
+% - Keep one sentence or checklist point per line where practical to improve git diffs.
+% - Use labels and \ref for all internal references.
+% - Keep URLs in \url{} so line breaking and hyperlinks are handled consistently.
+% - Consider splitting this file into sections with \input{} if the checklist grows.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.8cm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{authblk}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+\setlist[itemize]{leftmargin=*, itemsep=0.45em, topsep=0.5em}
+\setlist[enumerate]{leftmargin=*, itemsep=0.45em, topsep=0.5em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\footnotesize Halmstad University School of Information Technology -- Thesis Checklist}
+\fancyfoot[R]{\footnotesize page \thepage(\pageref{LastPage})}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\footnotesize Halmstad University School of Information Technology -- Thesis Checklist}
+  \fancyfoot[R]{\footnotesize page \thepage(\pageref{LastPage})}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+\title{Thesis Checklist}
+\author{Pererik Andreasson}
+\affil{Halmstad University School of Information Technology, Halmstad, Sweden}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Version Control}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.16\textwidth}|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.56\textwidth}|}
+\hline
+\textbf{Change Type} & \textbf{Date} & \textbf{Notes} \\
+\hline
+Original date & July 1, 2026 & Replacing the previous version (\texttt{exjobbschecklistan\_bpa20220325.pdf}). \\
+\hline
+Major updates & July 1, 2026 & Significant content or structural updates. \\
+\hline
+Minor editings & \today & Minor wording, formatting, and typo corrections. \\
+\hline
+\end{tabular}
+\end{center}
+
+Most here covers bachelor theses, one-year master's theses (magister), and full master's theses.
+
+\section*{Table of criteria}
+\label{sec:criteria}
+
+The criteria below should be fulfilled by a submitted report in order to be accepted for examination.
+For detailed explanations of each criterion, see the referenced sections.
+
+\begin{itemize}
+  \item The report was created with automated formatting and dynamic linking of all references and citations, such as EndNote, Mendeley, or Bib\TeX. Guidelines for references are given in Section~\ref{sec:references}.
+  \item All figure, code-listing, and similar demands are fulfilled. Guidelines are given in Section~\ref{sec:figures}.
+  \item All table demands are fulfilled. Guidelines are given in Section~\ref{sec:tables}.
+  \item All equation demands are fulfilled. Guidelines are given in Section~\ref{sec:equations}.
+  \item The report is in the University report template, and it opens like a book, with new chapters and similar elements starting on a right-hand page with an odd page number.
+  \item \textbf{Proofreading:} Have you run a spell check or grammar check on the report?
+  \item \textbf{Structure of the report:} Are all the report elements in the correct order? If any are missing, do you have a good justification for this?
+  \item \textbf{Abstract:} Is the abstract really a summary of the report's main points? Is it possible to get a good idea of what you have achieved just by reading the abstract?
+  \item \textbf{Table of contents:} Do all chapters and sub-chapters have appropriate headings so that the table of contents itself gives a good idea of the report?
+  \item \textbf{Problem statement:} Is the problem statement clearly presented, and is the rest of the report focused on answering it throughout?
+  \item \textbf{Conclusions:} Do the conclusions provide answers to the problem?
+\end{itemize}
+
+\section{References}
+\label{sec:references}
+
+For an extensive guideline on how references should be formatted, see the webpage of the University Library of Karolinska Institutet:
+\url{https://kib.ki.se/en/write-cite/writing-references-apa-vancouver/reference-guides/reference-guide-vancouver}
+
+It essentially overlaps with the much recommended IEEE Citation Guidelines, which can be found here:
+\url{https://ieee-dataport.org/sites/default/files/analysis/27/IEEE%20Citation%20Guidelines.pdf}
+
+If the link is dead, search your favourite search engine for ``IEEE citation guide'' and you will likely find it.
+Follow the IEEE Citation Guidelines strictly, but add DOI information for sources that have a DOI.
+Do not use ordinary web links to journal articles or other published work.
+For example, the DOI link \url{https://doi.org/10.3352/jeehp.2013.10.3} is encouraged, while a web-page link such as \url{https://jeehp.org/journal/view.php?doi=10.3352/jeehp.2013.10.3} leads to a failing grade, even though both point to the same paper.
+
+\section{Figures}
+\label{sec:figures}
+
+All figures shall:
+
+\begin{itemize}
+  \item have a white background;
+  \item be clear, which means using sufficiently large fonts and thick lines in the figure. If unsure, print two pages on one page, that is, at half size. If the figure is even the slightest bit hard to read, increase the font size, make the lines thicker, and so on;
+  \item have a number;
+  \item have a caption below the figure, with no title on the figure itself, describing the figure. Long captions are good, and several lines are acceptable;
+  \item also be described in the text with reference to the figure number. Enough information should be included in the body text so that the reader can decide whether it is worth taking a break to look at the figure in detail. Some repetition between the caption and the body text is acceptable;
+  \item either be your own creation or be used with the copyright owner's permission, with correct attribution.\footnote{\url{https://writingguide.se/publishing/copyright/}}
+\end{itemize}
+
+\section{Tables}
+\label{sec:tables}
+
+All tables shall:
+
+\begin{itemize}
+  \item have an explanatory caption above the table describing its contents. Small tables are acceptable in the report when they clarify something, but long tables, for example half a page or more, are usually better placed in an appendix. If the table contains data, consider publishing the data and referencing it with a link to a data repository instead;
+  \item have table headers. If the table breaks over a page, the second page also needs the table headers.
+\end{itemize}
+
+\section{Equations}
+\label{sec:equations}
+
+All equations shall:
+
+\begin{itemize}
+  \item have a number;
+  \item be referred to from the body text, and all symbols shall be explained in the body text.
+\end{itemize}
+
+\end{document}
